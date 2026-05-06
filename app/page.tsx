@@ -9,9 +9,9 @@ import { Footer } from "@/components/footer";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Miraf Amare - Fullstack Developer & UI/UX Designer",
+  title: "Miraf Amare - Fullstack Developer & Automation Specialist",
   description:
-    "Portfolio of Miraf Amare,Fullstack Developer and UI/UX Designer",
+    "Portfolio of Miraf Amare, Fullstack Developer and Automation Workflow Expert focusing on n8n, Make.com, and robust web applications.",
 };
 
 export default function Home() {

@@ -4,18 +4,18 @@ import { Briefcase } from "lucide-react";
 export function Experience() {
   const experiences = [
     {
-      title: "FullStack Developer",
-      company: "",
-      period: "Present",
+      title: "Fullstack Developer & Automation Specialist",
+      company: "Freelance",
+      period: "2023 - Present",
       description:
-        "Contributed to diverse full stack projects by optimizing performance, enhancing user experience, and delivering fast, efficient, and scalable solutions across front-end and back-end systems.",
+        "Architecting robust web applications and advanced automation workflows using n8n and Make.com. Focused on delivering scalable solutions that optimize business processes and enhance user engagement.",
     },
     {
-      title: "Fresher UI/UX Designer | Frontend Developer",
-      company: "",
-      period: "Present",
+      title: "Frontend Developer & UI/UX Designer",
+      company: "Various Projects",
+      period: "2022 - 2023",
       description:
-        "Contributed to various projects, focusing on enhancing user experience through thoughtful design and efficient development.",
+        "Crafted intuitive user interfaces and responsive web applications. Specialized in bridging the gap between design aesthetics and technical implementation with a focus on clean, performant code.",
     },
   ];
 

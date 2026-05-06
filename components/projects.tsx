@@ -5,46 +5,30 @@ import { Layers, LayoutDashboard } from "lucide-react";
 export function Projects() {
   const projects = [
     {
-      title: "SKINCARE E-COMMERCE PLATFORM",
-      role: "Full Stack Developer & UI/UX Designer",
+      title: "E-Commerce Platform",
+      role: "Full Stack Developer",
       objectives:
-        "Built a seamless shopping experience for skincare products, emphasizing aesthetic design and user trust.",
-      skills: [
-        "Figma",
-        "React",
-        "Tailwind",
-        "Node.js",
-        "Express",
-        "mysql",
-        "Zustand",
-      ],
+        "Developed a comprehensive e-commerce solution for a private client, focusing on scalability and secure transaction handling.",
+      skills: ["React", "Node.js", "PostgreSQL", "REST APIs", "Tailwind CSS"],
       impact:
-        "Increased user engagement and boosted sales conversions by 40% through optimized UI and performance.",
-      icon: <Layers className="h-6 w-6 text-pink-600 dark:text-pink-400" />,
-      color: "bg-pink-100 dark:bg-pink-900/20",
-      link: "https://glamdermazone.com/", // Replace with your actual URL
+        "Delivered a production-ready platform with integrated cart, product management, and secure checkout workflows.",
+      image: "/images/ecommerce.png",
+      icon: <Layers className="h-6 w-6 text-blue-600 dark:text-blue-400" />,
+      color: "bg-blue-100 dark:bg-blue-900/20",
     },
     {
-      title: "Car Accident Prevention and Emergency Response System",
-      role: "Contributer as FullStack Developer & UI/UX",
+      title: "College Portal System",
+      role: "Lead Developer",
       objectives:
-        "an anticipated School project  which Designed an immersive, scroll-driven interface to visualize real-time accident data and emergency workflows in an engaging, intuitive format.",
-      skills: [
-        "Figma",
-        "React",
-        "Framer Motion",
-        "Tailwind",
-        "Node.js",
-        "Express",
-        "MongoDB",
-      ],
+        "Designed and implemented a web-based portal to streamline academic data management and student-staff interaction.",
+      skills: ["React", "Node.js", "MongoDB", "Authentication", "System Design"],
       impact:
-        "Improved user comprehension and response efficiency through interactive storytelling and dynamic UI animations.",
+        "Enhanced data accessibility and administrative efficiency through a centralized dashboard and real-time updates.",
+      image: "/images/college-portal.png",
       icon: (
-        <LayoutDashboard className="h-6 w-6 text-amber-600 dark:text-amber-400" />
+        <LayoutDashboard className="h-6 w-6 text-emerald-600 dark:text-emerald-400" />
       ),
-      color: "bg-amber-100 dark:bg-amber-900/20",
-      link: "https://integrated-project-rho.vercel.app/", // Replace with actual link
+      color: "bg-emerald-100 dark:bg-emerald-900/20",
     },
   ];
 
@@ -60,32 +44,38 @@ export function Projects() {
           {projects.map((project, index) => (
             <Card
               key={index}
-              className="border-none shadow-sm hover:shadow-md transition-shadow"
+              className="group overflow-hidden border-none shadow-sm hover:shadow-xl transition-all duration-300"
             >
+              <div className="relative h-48 w-full overflow-hidden">
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent" />
+                <div className={`absolute top-4 left-4 p-2 rounded-lg ${project.color} backdrop-blur-sm`}>
+                  {project.icon}
+                </div>
+              </div>
               <CardContent className="p-6">
-                <div className="flex items-start gap-4 mb-4">
-                  <div className={`p-3 rounded-lg ${project.color}`}>
-                    {project.icon}
-                  </div>
-                  <div>
-                    <h3 className="font-bold">{project.title}</h3>
-                    <p className="text-sm text-muted-foreground">
-                      {project.role}
-                    </p>
-                  </div>
+                <div className="mb-4">
+                  <h3 className="text-xl font-bold">{project.title}</h3>
+                  <p className="text-sm text-primary font-medium">
+                    {project.role}
+                  </p>
                 </div>
 
-                <div className="space-y-3 mt-4">
+                <div className="space-y-4">
                   <div>
-                    <h4 className="text-sm font-medium">Objectives</h4>
-                    <p className="text-sm">{project.objectives}</p>
+                    <h4 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground mb-1">Objectives</h4>
+                    <p className="text-sm leading-relaxed">{project.objectives}</p>
                   </div>
 
                   <div>
-                    <h4 className="text-sm font-medium">Skills Utilized</h4>
-                    <div className="flex flex-wrap gap-2 mt-1">
+                    <h4 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground mb-2">Skills Utilized</h4>
+                    <div className="flex flex-wrap gap-2">
                       {project.skills.map((skill, i) => (
-                        <Badge key={i} variant="secondary">
+                        <Badge key={i} variant="secondary" className="bg-secondary/50">
                           {skill}
                         </Badge>
                       ))}
@@ -93,22 +83,9 @@ export function Projects() {
                   </div>
 
                   <div>
-                    <h4 className="text-sm font-medium">Impact</h4>
-                    <p className="text-sm">{project.impact}</p>
+                    <h4 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground mb-1">Impact</h4>
+                    <p className="text-sm leading-relaxed">{project.impact}</p>
                   </div>
-
-                  {project.link && (
-                    <div className="pt-2">
-                      <a
-                        href={project.link}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-sm text-primary hover:underline"
-                      >
-                        View Project →
-                      </a>
-                    </div>
-                  )}
                 </div>
               </CardContent>
             </Card>

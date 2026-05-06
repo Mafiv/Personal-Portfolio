@@ -34,16 +34,15 @@ export function Contact() {
     e.preventDefault();
     setIsSubmitting(true);
 
-    // Simulate form submission - replace with actual form handling
-    try {
-      // You can integrate with services like Formspree, Netlify Forms, or your own backend
-      await new Promise((resolve) => setTimeout(resolve, 1000)); // Simulate API call
+      try {
+      // Simulate API call
+      await new Promise((resolve) => setTimeout(resolve, 1500));
 
-      alert(
-        "Message sent successfully! Thank you for your message. I'll get back to you soon."
-      );
+      toast({
+        title: "Message sent successfully!",
+        description: "Thank you for reaching out. I'll get back to you soon.",
+      });
 
-      // Reset form
       setFormData({
         name: "",
         email: "",
@@ -51,9 +50,11 @@ export function Contact() {
         message: "",
       });
     } catch (error) {
-      alert(
-        "Error sending message. Please try again or contact me directly via email."
-      );
+      toast({
+        title: "Error sending message",
+        description: "Please try again or contact me directly via email.",
+        variant: "destructive",
+      });
     } finally {
       setIsSubmitting(false);
     }

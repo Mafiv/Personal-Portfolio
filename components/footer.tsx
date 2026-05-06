@@ -13,7 +13,7 @@ export function Footer() {
               Miraf<span className="text-primary">.</span>
             </Link>
             <p className="text-sm text-muted-foreground mt-1">
-              Fullstack Developer & UI/UX Designer
+              Fullstack Developer & Automation Specialist
             </p>
           </div>
 

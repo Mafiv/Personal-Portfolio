@@ -59,4 +59,16 @@
   html {
     scroll-behavior: smooth;
   }
+
+  .glass {
+    @apply bg-background/60 backdrop-blur-md border border-white/10 dark:border-white/5;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-blue-500;
+  }
+
+  .section-padding {
+    @apply py-20 md:py-32;
+  }
 }
